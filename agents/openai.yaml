@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 431"
+  short_description: "色底白卡：把照片主体收成双色平涂大形，浮在鲜亮色底的白卡片上"
+  default_prompt: "Use $xxd-panel-431 to turn my photo into Colour-Ground Card artwork."

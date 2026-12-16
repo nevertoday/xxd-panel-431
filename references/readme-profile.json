@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 431｜Colour-Ground Card: keeps the photo above and sets a Chinese two-colour Swiss-grid card on a vivid ground below. The subject becomes a geometric flat hero in two hard-edged colours with an offset hairline, on a white card over a hard complementary shadow. One vivid and one steady colour from the photo, bright, fervent and festive. A centred grid holds the form high, with side labels and a dense grid of rounded pills below; the card fills most of the lower half with even margins. Ticket-like type in any language, simplified Chinese when used: one title for an object or place, one small English word, and one note, with no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-431 or asks for a two-colour Swiss-grid ticket card, a white card on a vivid ground, or pill modules from a photo.",
+  "short_description": "色底白卡：把照片主体收成双色平涂大形，浮在鲜亮色底的白卡片上",
+  "zh-CN": {
+    "name": "色底白卡",
+    "tagline": "把照片主体收成双色平涂大形，浮在鲜亮色底的白卡片上。",
+    "look": "上半留着原照片的真实摄影风貌，主体、光线和现场都在，这里不加新的字。下半是鲜亮的有色底，一张白卡片浮在上面，占住这块画面的大半，四周留出清楚匀齐的页边，不碰到画边，卡片背后错出一块互补色的硬投影。照片里的主体收成居中的几何平涂大形，以一艳一沉的双色做硬边填色，轮廓是错开的细线，颜色取自照片，底色明亮、颜色很纯，观感明朗、热烈、喜庆。卡片按中轴对称的框中框网格排开，大形压在中上部，两侧竖排小字对称配重，下部是密而整齐的圆角胶囊模块；顶部是取自照片里具体物件或地点的展签式标题，旁边并排英文小词，底部放注释，不写感想，字像票据上的字，语种不限，用到中文时写简体。",
+    "traits": [
+      "双色硬边平涂大形",
+      "鲜亮色底上的白卡片",
+      "互补色错位硬投影",
+      "圆角胶囊模块",
+      "票据式展签标题"
+    ],
+    "good": [
+      "轮廓清楚的单个主体：一个人、一只狗、一把椅子、一辆自行车、一束花",
+      "颜色鲜明的食物、器物和小地方：切开的水果、一碗面、一座凉亭、一艘小船",
+      "能收成一块大形的自然和天气：一棵雪松、一轮落日、一把雨里的伞"
+    ],
+    "poor": [
+      "一群人、整条街或主体不清楚的照片，收不成居中的一块大形",
+      "想在下半保留照片质感，或画出更多颜色、渐变和柔和阴影",
+      "想写感想和抒情句，或标题不取照片里的物件和地点",
+      "想让卡片贴住画边、去掉错位硬投影，或改成手写字"
+    ]
+  },
+  "en": {
+    "name": "Colour-Ground Card",
+    "tagline": "Turns your photo's subject into a two-colour flat form on a white card over a vivid ground.",
+    "look": "The upper half keeps the photograph as it was taken, so the subject, the light and the place stay, and no new words are added. The lower half is a vivid coloured ground with a white card floating on it, filling most of that half, clear even margins all around so the card never touches the edge, and a complementary hard shadow offset behind the card. The subject becomes a centred geometric flat form in two hard-edged colours, one vivid and one steady, taken from the photograph, traced by an offset hairline, on a bright, high-chroma ground that feels fervent and festive. The card is a centre-axis frame within a frame, the form weighting the upper middle, small vertical lettering balancing both sides, and rounded pill modules in a dense orderly grid below; the top carries an exhibit-label title naming a concrete object or place in the photograph, a small English word beside it, and an annotation at the bottom, with no reflective musings, the letters like type on a ticket, in any language, and in simplified characters whenever Chinese is used.",
+    "traits": [
+      "Two-colour hard-edged flat form",
+      "White card on a vivid ground",
+      "Offset complementary hard shadow",
+      "Rounded pill modules",
+      "Ticket-like exhibit title"
+    ],
+    "good": [
+      "A single subject with a clear outline: a person, a dog, a chair, a bicycle, a bunch of flowers",
+      "Vivid food, objects and small places: cut fruit, a bowl of noodles, a pavilion, a small boat",
+      "Nature and weather that can become one large form: a snow pine, a setting sun, an umbrella in the rain"
+    ],
+    "poor": [
+      "A crowd, a whole street or a photo with no clear subject, which will not become one centred form",
+      "Requests to keep a photographic lower half, or to add more colours, gradients or soft shadows",
+      "Requests for reflective musings, or a title that does not name an object or place in the photo",
+      "Requests for a card that touches the edge, no offset hard shadow, or handwriting"
+    ]
+  },
+  "ja": {
+    "name": "色地の白カード",
+    "tagline": "写真の主体を二色の平塗りにし、鮮やかな色地に浮く白いカードへまとめます。",
+    "look": "上半分は撮影された写真のまま、主体と光と場が残り、新しい文字は入りません。下半分は鮮やかな色地で、白いカードが浮かんでその大半を占め、周囲に揃った余白を残して端に触れず、背後には補色の硬い影がずれて落ちます。主体は中央の幾何学的な平塗りの大形になり、写真から採った鮮やかな色と落ち着いた色で硬い縁のまま塗り、輪郭はずらした細い線で、明るく彩度が高く、明朗で熱くめでたい気分です。カードは中軸対称の枠の中の枠で、大形が上寄りに重心を置き、両脇の縦書きの小さな字が釣り合い、下には角丸のカプセル形モジュールが密に揃い、上部には写真の具体的な物か場所から採った展示ラベルのような題と小さな英単語、下部に注記が入り、感想は書かず、文字は切符のようで、言語は問わず、中国語なら簡体字です。",
+    "traits": [
+      "二色の硬縁平塗り",
+      "鮮やかな色地に浮く白カード",
+      "補色のずれた硬い影",
+      "角丸のカプセルモジュール",
+      "切符のような展示ラベル"
+    ],
+    "good": [
+      "輪郭のはっきりした単体：人、犬、椅子、自転車、花束",
+      "色の対比が明確な食べ物、器物、小さな場所：切った果物、麺、あずまや、小舟",
+      "一つの大形にできる自然と天候：雪の松、沈む太陽、雨の中の傘"
+    ],
+    "poor": [
+      "群衆、通り全体、主体の曖昧な写真（中央の一つの大形にまとまりません）",
+      "下半分に写真の質感を残したい、色を増やしたい、グラデーションや柔らかい影にしたい場合",
+      "感想や抒情を書きたい、題を写真の物や場所から取らない場合",
+      "カードを端まで寄せたい、ずれた硬い影を消したい、手書きにしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "색바탕 흰 카드",
+    "tagline": "사진 속 주체를 두 색의 평면으로 줄여, 선명한 색 바탕 위의 흰 카드에 올립니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라 주체와 빛과 장소가 남고, 새 글자는 들어가지 않습니다. 아래쪽은 선명한 색 바탕 위에 흰 카드가 떠 그 부분의 대부분을 차지하고, 둘레에 고른 여백을 두어 가장자리에 닿지 않으며, 카드 뒤로는 보색의 딱딱한 그림자가 어긋나 있습니다. 주체는 가운데의 기하학적 평면 형태로 줄고, 사진에서 가져온 화려한 색과 가라앉은 색으로 단단한 가장자리를 채우며, 윤곽은 어긋난 가는 선이고, 바탕은 밝고 채도가 높아 환하고 뜨겁고 경사스럽습니다. 카드는 중심축이 대칭인 틀 안의 틀이라 형태가 위쪽 가운데를 누르고, 양쪽의 세로 작은 글자가 균형을 잡으며, 아래에는 모서리가 둥근 캡슐 모듈이 빽빽하고 가지런히 놓이고, 위에는 사진 속 구체적인 물건이나 장소에서 딴 전시 라벨식 제목과 작은 영어 단어가 나란히 있고, 아래에는 주석이 있으며, 감상은 쓰지 않고, 글자는 차표의 글자 같고, 언어는 가리지 않으며, 중국어를 쓸 때는 간체입니다.",
+    "traits": [
+      "두 색의 단단한 평면",
+      "선명한 색 바탕 위의 흰 카드",
+      "어긋난 보색의 딱딱한 그림자",
+      "둥근 캡슐 모듈",
+      "표 같은 전시 라벨 제목"
+    ],
+    "good": [
+      "윤곽이 분명한 하나의 주체: 사람, 개, 의자, 자전거, 꽃다발",
+      "색 대비가 선명한 음식, 기물, 작은 장소: 자른 과일, 면, 정자, 작은 배",
+      "하나의 큰 형태로 줄일 자연과 날씨: 눈 쌓인 소나무, 지는 해, 비 속의 우산"
+    ],
+    "poor": [
+      "여러 사람, 거리 전체, 주체가 흐린 사진(가운데 하나의 큰 형태로 모이지 않습니다)",
+      "아래쪽에 사진 질감을 남기거나, 색을 더하거나, 그러데이션과 부드러운 그림자를 원하는 경우",
+      "감상이나 서정 문장을 쓰거나, 제목을 사진 속 물건이나 장소에서 따지 않는 경우",
+      "카드를 가장자리에 붙이거나, 어긋난 딱딱한 그림자를 빼거나, 손글씨로 바꾸고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "بطاقة الأرض الملونة",
+    "tagline": "يحوّل عنصر الصورة إلى شكل مسطّح بلونين على بطاقة بيضاء تطفو فوق أرضية زاهية.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، فيحضر العنصر والضوء والمكان، ولا تُضاف كلمات جديدة. النصف السفلي أرضية ملونة زاهية تطفو عليها بطاقة بيضاء تشغل معظم هذا الجزء، بهوامش واضحة متساوية من كل جهة فلا تلمس الحافة، وخلفها ظل صلب بلون مكمّل منزاح عن البطاقة. يُختزل العنصر إلى شكل هندسي مسطّح في الوسط، يُملأ بلونين ذوي حواف قاطعة، أحدهما زاهٍ والآخر رصين، مأخوذين من الصورة، ويحيطه خط شعري منزاح، على أرضية فاتحة مشبعة تبدو حارّة واحتفالية. تنتظم البطاقة على محور وسط متناظر، إطار داخل إطار، ويثقل الشكل قسمها الأعلى، وتوازنه كتابتان صغيرتان عموديتان على الجانبين، وفي الأسفل وحدات كبسولة مستديرة الزوايا في شبكة كثيفة منتظمة؛ في الأعلى عنوان على هيئة بطاقة عرض مأخوذ من شيء أو مكان محدد في الصورة وإلى جانبه كلمة إنجليزية صغيرة، وفي الأسفل تعليق، بلا خواطر، والحروف كحروف التذكرة، بأي لغة، والصينية عند استخدامها بالرسم المبسّط.",
+    "traits": [
+      "شكل مسطّح بحواف قاطعة ولونين",
+      "بطاقة بيضاء على أرضية زاهية",
+      "ظل صلب مكمّل منزاح",
+      "وحدات كبسولة مستديرة",
+      "عنوان كبطاقة عرض على تذكرة"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط: شخص، كلب، كرسي، دراجة، باقة زهر",
+      "طعام وأشياء وأماكن صغيرة زاهية اللون: فاكهة مقطوعة، وعاء شعرية، مظلة حديقة، قارب صغير",
+      "طبيعة وطقس يمكن جمعهما في شكل كبير: صنوبر تحت الثلج، شمس غاربة، مظلة في المطر"
+    ],
+    "poor": [
+      "حشد أو شارع كامل أو صورة بلا عنصر واضح، إذ لا تُجمع في شكل واحد في الوسط",
+      "طلب إبقاء النصف السفلي بصورة فوتوغرافية، أو إضافة ألوان أخرى أو تدرّج أو ظل ناعم",
+      "طلب خواطر تأملية، أو عنوان لا يسمّي شيئاً أو مكاناً في الصورة",
+      "طلب بطاقة تلامس الحافة، أو حذف الظل الصلب المنزاح، أو خط يدوي"
+    ]
+  }
+}
