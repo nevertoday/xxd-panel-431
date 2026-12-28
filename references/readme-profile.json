@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 431｜Colour-Ground Card: keeps the photo above and sets a Chinese two-colour Swiss-grid card on a vivid ground below. The subject becomes a geometric flat hero in two hard-edged colours with an offset hairline, on a white card over a hard complementary shadow. One vivid and one steady colour from the photo, bright, fervent and festive. A centred grid holds the form high, with side labels and a dense grid of rounded pills below; the card fills most of the lower half with even margins. Ticket-like type in any language, simplified Chinese when used: one title for an object or place, one small English word, and one note, with no musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-431 or asks for a two-colour Swiss-grid ticket card, a white card on a vivid ground, or pill modules from a photo.",
-  "short_description": "色底白卡：把照片主体收成双色平涂大形，浮在鲜亮色底的白卡片上",
+  "short_description": "鲜亮圆角卡·错位硬投影·出厂合格证：把照片主体收成双色平涂大形，浮在鲜亮色底的白卡片上",
   "zh-CN": {
-    "name": "色底白卡",
+    "name": "鲜亮圆角卡·错位硬投影·出厂合格证",
+    "old_name": "色底白卡",
+    "open": "红灯笼和红谷仓，都被印上了条形码和编号。物件压成双色平涂，装进亮底上的圆角白卡里。",
+    "points": [
+      {
+        "title": "屋顶空着，底下才不乱",
+        "text": "红谷仓那张，原照片的蓝天草地本来铺得很开。画里把天空和屋顶留成米白，底下排了两层圆角方框。上面空出来，底下塞满词条也不乱。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "绒布椅子变了手感",
+        "text": "红椅子那张，绒布的软劲变了样。椅面压成平涂红块，白卡右下还错出硬红投影。这么一换，白卡就像厚硬卡纸，拿在手里边角很挺括。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "全是平涂色块，卡片怎么浮起来？靠的是「硬投影」，就是不虚化、往右下错开的实色影块。影子不糊边，颜色又跳，白卡看着就从底上抬起来了一截。做张行李牌也合适。",
+    "trick_prompt": "亮色底浮着圆角白卡，背后错出互补色硬投影；主体双色平涂，配胶囊圆角模块和对称网格，四边留匀齐页边距。",
+    "when": "颜色鲜明的静物或特写：彩椅、水果、灯笼，或者亮墙前的宠物。",
     "tagline": "把照片主体收成双色平涂大形，浮在鲜亮色底的白卡片上。",
     "look": "上半留着原照片的真实摄影风貌，主体、光线和现场都在，这里不加新的字。下半是鲜亮的有色底，一张白卡片浮在上面，占住这块画面的大半，四周留出清楚匀齐的页边，不碰到画边，卡片背后错出一块互补色的硬投影。照片里的主体收成居中的几何平涂大形，以一艳一沉的双色做硬边填色，轮廓是错开的细线，颜色取自照片，底色明亮、颜色很纯，观感明朗、热烈、喜庆。卡片按中轴对称的框中框网格排开，大形压在中上部，两侧竖排小字对称配重，下部是密而整齐的圆角胶囊模块；顶部是取自照片里具体物件或地点的展签式标题，旁边并排英文小词，底部放注释，不写感想，字像票据上的字，语种不限，用到中文时写简体。",
     "traits": [
